@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Rip your PGS subtitles"
+DESCRIPTION="Rip your PGS and VobSub subtitles"
 HOMEPAGE="https://github.com/ratoaq2/pgsrip"
 
 LICENSE="MIT"
